@@ -225,7 +225,7 @@ Open your browser at:
 ```text
 http://localhost:8501
 ```
-
+https://smartcart-ai00.streamlit.app/
 ---
 
 # 📸 Project Preview
